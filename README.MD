@@ -12,7 +12,7 @@ Este é um projeto simples de estudo, implementando um CRUD básico em PHP puro 
 
 1.  **Clone o Repositório ou Baixe os Arquivos:**
     ```bash
-    git clone [LINK_DO_SEU_REPOSITORIO]
+    git clone ['https://github.com/Oluiscruz/oficinaUNIFBV']
     cd oficina-artes
     ```
 
